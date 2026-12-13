@@ -89,8 +89,18 @@
   ],
   "launcherVersion": "1.0.0",
   "launcherUrl": "https://github.com/NandoEstebanEC/GameForge/releases/download/v1.0.0/GalacticForge.exe",
-  "launcherSha256": "884ee55b8db5d8826821d4648f3a39b0dd7bd452252436845df32a201d4812c4",
+  "launcherSha256": "7395e35dbf80e4cdc8983723e2ceb42bce2016858b29b2374595f118d7cf1f10",
   "launcherMacUrl": "https://github.com/NandoEstebanEC/GameForge/releases/download/v1.0.0/GalacticForge-mac.zip",
   "launcherMacSha256": "bd0f6bdcc9a3b346fbe9d92513bd8093b61987b492255bbe595782361a67b5c2",
-  "launcherMacBuildId": "1.0.0-20260916005811-e1ae6fa"
+  "launcherMacBuildId": "1.0.0-20260916005811-e1ae6fa",
+  "base": {
+    "neoForgeVersion": "21.1.248",
+    "archivos": {
+      "win-x64": {
+        "url": "https://stmcatm10distaduwnt.blob.core.windows.net/instalacion/base-21.1.248-win-x64-2a584220.zip",
+        "sha256": "2a5842207d47da34115e11bf702daa63972d1df36acb841a17c4ce060d48eb49",
+        "sizeBytes": 1060576251
+      }
+    }
+  }
 }
