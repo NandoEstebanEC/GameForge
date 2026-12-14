@@ -2,8 +2,8 @@
   "packVersion": "1.0.0",
   "minLauncherVersion": "1.0.0",
   "packUrl": "https://github.com/NandoEstebanEC/GameForge/releases/download/v1.0.0/galacticforge-1.0.0.zip",
-  "sha256": "6c66485ef8d191f4a6071fe07dca031253f523c9a06ab829613e9923a52c46f0",
-  "sizeBytes": 489345545,
+  "sha256": "6ed8da22d8bd1cb50de0ae2449866553e944b368ea04c32502df04047a6afe69",
+  "sizeBytes": 489350414,
   "modJars": [
     "appleskin-neoforge-mc1.21-3.0.9.jar",
     "architectury-13.0.11-neoforge.jar",
