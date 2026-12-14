@@ -2,8 +2,8 @@
   "packVersion": "1.0.0",
   "minLauncherVersion": "1.0.0",
   "packUrl": "https://github.com/NandoEstebanEC/GameForge/releases/download/v1.0.0/galacticforge-1.0.0.zip",
-  "sha256": "1af7702370a4ce937312ed9ddba5d689e56d71c32d110b2b3977f7bb3cf80a9f",
-  "sizeBytes": 489351848,
+  "sha256": "9283296ceb597faba4d42aa4bd65654fcaf6d401df8a1425d6d15299f9915f6e",
+  "sizeBytes": 489359749,
   "modJars": [
     "appleskin-neoforge-mc1.21-3.0.9.jar",
     "architectury-13.0.11-neoforge.jar",
@@ -84,8 +84,8 @@
     "visuality-forge-3.0.0.jar",
     "voicechat-neoforge-1.21.1-2.6.22.jar",
     "waystones-neoforge-1.21.1-21.1.40.jar",
-    "xaerominimap-neoforge-1.21.1-26.4.2.jar",
-    "xaeroworldmap-neoforge-1.21.1-1.44.2.jar"
+    "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+    "xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
   ],
   "base": {
     "neoForgeVersion": "21.1.248",
